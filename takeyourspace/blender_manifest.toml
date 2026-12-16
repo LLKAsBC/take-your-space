@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "takeyourspace"
+version = "1.2.0"
+name = "Take Your Space"
+tagline = "修正角色动画中衣物、皮肤和道具受挤压时的局部穿模"
+maintainer = "LLKAsBC"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = [
+  "Animation",
+  "Rigging",
+  "Mesh",
+  "Physics",
+]
+
+[permissions]
+files = "Export selected animation to a user-specified Alembic file"
